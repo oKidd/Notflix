@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Notflix Popup</title>
+  <script src="./tailwind.js"></script>
+  <script src="./popup.js"></script>
+</head>
+
+<body class="m-0 p-0 w-[400px] h-[600px] bg-gradient-to-t from-neutral-800 to-black border-0 text-white">
+  <div class="w-full h-full grid grid-cols-2 items-center justify-center overflow-hidden">
+    <div class="w-full h-14 flex items-center justify-center">
+      <img id="icon" src="./128.webp" alt="icon" class="h-16">
+    </div>
+    <div class="w-full h-[100px] flex items-center justify-center">
+      <img id="play" class="cursor-pointer" src="./play.webp" alt="play">
+    </div>
+    <div id="dialog-container" class="col-span-2 w-full h-[500px] overflow-hidden"></div>
+  </div>
+
+</body>
+
+</html>
